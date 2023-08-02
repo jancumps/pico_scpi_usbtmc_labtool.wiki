@@ -1,4 +1,4 @@
-#contributing
+# contributing
 
 check the [project backlog](https://github.com/users/jancumps/projects/4) for pending work
 
