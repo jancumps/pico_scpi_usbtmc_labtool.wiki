@@ -1,14 +1,18 @@
 
 
-# pins
+# SCPI functions and pins
 
 ## gpio out
-0: 22 (led on pico-eurocard)
+`DIGI:OUT# 0|1`  
+`DIGI:OUT#?`  
+0: 22 (led on pico-eurocard)  
 1: 14  
 2: 15
 ## gpio in
+`DIGI:IN#?`  
 0: 27 (button on pico-eurocard)  
 ## adc
+`ANA:IN#?`  
 0: ADC0 GP26  
 1: ADC2 GP28  
 
