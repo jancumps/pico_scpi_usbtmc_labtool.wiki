@@ -9,10 +9,10 @@
 1: 14  
 2: 15
 ## gpio in
-`DIGI:IN#?`  
+`DIGI:INP#?`  
 0: 27 (button on pico-eurocard)  
 ## adc
-`ANA:IN#?`  
+`ANA:INP#?`  
 0: ADC0 GP26  
 1: ADC2 GP28  
 
