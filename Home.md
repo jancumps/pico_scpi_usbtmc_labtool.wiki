@@ -1,3 +1,17 @@
+
+
+# pins
+
+## gpio out
+0: 22 (led on pico-eurocard)
+1: 14  
+2: 15
+## gpio in
+0: 27 (button on pico-eurocard)  
+## adc
+0: ADC0 GP26  
+1: ADC2 GP28  
+
 # contributing
 
 check the [project backlog](https://github.com/users/jancumps/projects/4) for pending work
