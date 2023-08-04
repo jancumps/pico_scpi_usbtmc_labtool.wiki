@@ -12,7 +12,7 @@
 `DIGI:INP#?`  
 0: 27 (button on pico-eurocard)  
 ## adc
-`ANA:INP#?`  
+`ANA:INP#:RAW?`  
 0: ADC0 GP26  
 1: ADC2 GP28  
 
