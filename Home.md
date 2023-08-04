@@ -11,10 +11,15 @@
 ## gpio in
 `DIGI:INP#?`  
 0: 27 (button on pico-eurocard)  
+? other? 
 ## adc
 `ANA:INP#:RAW?`  
 0: ADC0 GP26  
 1: ADC2 GP28  
+## pwm
+`ANA:OUTP#:RAW`  
+0: ?  
+
 
 # contributing
 
