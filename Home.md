@@ -16,6 +16,11 @@
 `ANA:INP#:RAW?`  
 0: ADC0 GP26  
 1: ADC2 GP28  
+## high definition adc (16 bit ADS1115)
+`ANA:HIRES:INP#:RAW?`  
+0: AIN0  
+...
+3: AIN3  
 ## pwm
 `ANA:OUTP#:RAW`  
 0: ?  
@@ -27,7 +32,7 @@ check the [project backlog](https://github.com/users/jancumps/projects/4) for pe
 
 ## branches
 - maintenance branch: main
-- branch for next release: feature-set-2
+- branch for next release: develop-set-3
 
 Both branches can be updated with pull requests from this repository or (prefered) your personal fork.  
 When working on a new feature, base the feature branch in your fork on feature-set-2, and create pull request that targets this repository's feature-set-2.  
