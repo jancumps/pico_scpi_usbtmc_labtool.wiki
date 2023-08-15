@@ -19,7 +19,8 @@
 ## high definition adc (16 bit ADS1115)
 `ANA:HIRES:INP#:RAW?`  
 0: AIN0  
-...
+1: AIN1  
+2: AIN2  
 3: AIN3  
 ## pwm
 `ANA:OUTP#:RAW`  
