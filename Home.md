@@ -23,8 +23,9 @@
 3: AIN3  
 ## pwm
 `ANA:OUTP#:RAW`  
-0: ?  
-
+0: GP16  
+1: GP17  
+2: GP18  
 
 # contributing
 
