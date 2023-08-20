@@ -23,7 +23,8 @@
 2: AIN2  
 3: AIN3  
 ## pwm
-`ANA:OUTP#:RAW`  
+`ANA:OUTP#:RAW <0:4095>`  
+`ANA:OUTP#:RAW?`  
 0: GP16  
 1: GP17  
 2: GP18  
