@@ -1,4 +1,4 @@
-# Programmer reference
+# Programmer guide
 [SCPI commands and LabVIEW driver blocks](https://community.element14.com/technologies/test-and-measurement/b/blog/posts/pst-program-the-pico-scpi-labtool) are documented on alement14 community.
 
 # SCPI functions and pins
