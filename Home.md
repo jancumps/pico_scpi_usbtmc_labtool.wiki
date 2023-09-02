@@ -1,4 +1,5 @@
-
+# Programmer reference
+[SCPI commands and LabVIEW driver blocks](https://community.element14.com/technologies/test-and-measurement/b/blog/posts/pst-program-the-pico-scpi-labtool) are documented on alement14 community.
 
 # SCPI functions and pins
 
@@ -37,7 +38,7 @@ check the [project backlog](https://github.com/users/jancumps/projects/4) for pe
 - maintenance branch: main
 - development branch for next release: develop-set-3
 
-Both branches can be updated with pull requests from this repository or (prefered) your personal fork.  
+Both branches can be updated with pull requests from this repository or (preferred) your personal fork.  
 When working on a new feature, base the feature branch in your fork on the development branch for the next release, and create pull request that targets this repository's development branch.  
 When working on a bug fix, base the feature branch in your fork on the maintenance branch main, and create pull request that targets this repository's main.  
 [Sync your fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) often. Also before starting a feature or creating a pull request.  
