@@ -12,8 +12,10 @@
 2: 15
 ## gpio in
 `DIGI:INP#?`  
-0: 27 (button on pico-eurocard)  
-? other? 
+0: 20  
+1: 21  
+2: 27 (button on pico-eurocard)  
+
 ## adc
 `ANA:INP#:RAW?`  
 0: ADC0 GP26  
