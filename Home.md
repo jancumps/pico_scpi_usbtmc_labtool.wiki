@@ -39,7 +39,7 @@ check the [project backlog](https://github.com/users/jancumps/projects/4) for pe
 
 ## branches
 - maintenance branch: main
-- development branch for next release: develop-set-4
+- development branch for next release: develop-set-5
 
 Both branches can be updated with pull requests from this repository or (preferred) your personal fork.  
 When working on a new feature, base the feature branch in your fork on the development branch for the next release, and create pull request that targets this repository's development branch.  
