@@ -15,7 +15,6 @@
 0: 20  
 1: 21  
 2: 27 (button on pico-eurocard)  
-
 ## adc
 `ANA:INP#:RAW?`  
 0: ADC0 GP26  
@@ -32,6 +31,22 @@
 0: GP16  
 1: GP17  
 2: GP18  
+
+# SCPI reference: device specific registers  
+## digital input:
+`STATus:OPERation:DIGItal:INPut:CONDition?`  
+`STATus:OPERation:DIGItal:INPut:PTRansition`  
+`STATus:OPERation:DIGItal:INPut:PTRansition?`  
+`STATus:OPERation:DIGItal:INPut:NTRansition`  
+`STATus:OPERation:DIGItal:INPut:NTRansition?`  
+`STATus:OPERation:DIGItal:INPut:EVENt?`  
+`STATus:OPERation:DIGItal:INPut:ENABle`  
+`STATus:OPERation:DIGItal:INPut:ENABle?`  
+0: 20  
+1: 21  
+2: 27 (button on pico-eurocard)  
+
+fanout: OPER[0]  
 
 # contributing
 
