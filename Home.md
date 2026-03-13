@@ -1,6 +1,6 @@
 # Programmer guide
 
-[SCPI commands and LabVIEW driver blocks](https://community.element14.com/technologies/test-and-measurement/b/blog/posts/pst-program-the-pico-scpi-labtool) are documented on element14 community.
+[SCPI commands and LabVIEW driver blocks](https://community.element14.com/technologies/test-and-measurement/b/blog/posts/pst-program-the-pico-scpi-labtool) are documented on element14 community.  
 !\[image](https://github.com/jancumps/pico\_scpi\_usbtmc\_labtool/assets/5400863/63deaa03-be4c-4276-925c-e9a5601f88d1)
 
 # SCPI Function Reference
